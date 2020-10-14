@@ -4,7 +4,7 @@
 # Login
 ![Login via Auth0 and callbackURLs](https://github.com/adi-ch2019/adi-ch-dev/blob/develop/docs/Screenshots/Login.jpg)
 
-# Movies List - added few movies int movies.json
+# Movies List - added few movies into movies.json
 ![ng-template simple filtering and display with scss files](https://github.com/adi-ch2019/adi-ch-dev/blob/develop/docs/Screenshots/MoviesList.jpg)
 
 # Filtering
